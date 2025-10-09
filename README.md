@@ -1,2 +1,3 @@
-# PRACTICAS-BACK-
-Desarrollo de las prácticas de la asignatura 
+# Práctica 1 
+Esta es la primera práctica de la asignatura 
+
